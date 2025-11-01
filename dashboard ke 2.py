@@ -12,8 +12,8 @@ from threading import Thread, Event
 # -----------------------------
 BROKER = "broker.hivemq.com"
 PORT = 1883
-TOPIC_DATA = "sic/dibimbing/DEVA/Alvaro/pub/dht"
-TOPIC_BUZZER = "sic/dibimbing/DEVA/Alvaro/sub/buzzer"
+TOPIC_DATA = "sic/dibimbing/DEVA/DANESWARA/pub/dht"
+TOPIC_BUZZER = "sic/dibimbing/DEVA/DANESWARA/sub/buzzer"
 
 # -----------------------------
 # Variabel Global
